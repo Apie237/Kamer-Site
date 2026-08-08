@@ -1,0 +1,100 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+
+}
+
+.searchbar {
+    display: flex;
+    width: 400px;
+}
+
+.searchbar input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid;
+    border-radius: 8px 0 0 8px;
+    outline: none;
+}
+
+.searchbar button {
+    padding: 12px 20px;
+    border: none;
+    background-color: green;
+    color: white;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+}
+
+.places {
+    background-color: rgb(0, 255, 76);
+    /* padding: 60px 8%; */
+    /* color: black; */
+    width: 900px;
+    height: 900px;
+    justify-items: center;
+    display: flex;
+}
+
+/* .places_board{
+    display: flex;
+    height: 600px;
+    background:red;
+    align-items: center;
+    justify-content: center;
+} */
+.places h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.section-description {
+    text-align: center;
+    color: black;
+    margin-bottom: 40px;
+}
+
+/*Cards Container*/
+.place-container {
+    padding-left: 0%;
+    margin: 20px, 20px, 20px, 20px;
+    background-color: grey;
+    display: flex;
+    gap: 18px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* .places_board{
+    width: 100 vw;
+    height:800px;
+    color: aqua;
+} */
+/*Individual card*/
+.place-card {
+    /* padding: 5px,20px,20px; */
+    padding-top: 0;
+    padding-bottom: 0;
+    margin: 10px;
+    margin: 10px;
+    width: 250px;
+    height: 250px;
+    text-align: center;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0);
+    transition: 0.3s;
+}
+
+/*Card hover effect*/
+.place-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0);
+}
+
+/*Image*/
+.place-card img {}
