@@ -1,0 +1,73 @@
+button {
+    background-color: blue;
+    color:lightblue
+}
+ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+ul li {
+   padding: 20px;  
+}
+ul{
+    list-style: none;
+}
+ul li a {
+    color: blue;
+    text-decoration: none;
+    font-size: 18px;
+}
+ul li a:hover {
+    color: darkblue;
+}
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(0, 0, 0, 0.45);
+    padding: 15px 40px;
+}
+nav ul {
+    display: flex;
+    gap: 20px;
+}
+nav button {
+    background-color: blue;
+    color: gray;
+    border: violet;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+main {
+    min-height: 600px;
+    padding: 100px 60px;
+    background-color: aquamarine;
+}
+.welcome {
+    color: blue;
+    font-size: 18px;
+    font-weight: bold;
+}
+.front-page h2 {
+    color: blue;
+    font-size: 18px;
+    margin: 20px 0;
+}
+.description {
+    color: blue;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+.explore-button {
+    background-color: blue;
+    color: white ;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.explore-button:hover {
+    background-color: black;
+}
