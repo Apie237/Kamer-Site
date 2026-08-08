@@ -1,0 +1,67 @@
+button{
+    background-color: rgb(23, 149, 54); 
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+ul{
+    background-color: aqua;
+    color: black;
+    padding: 10px 15px;
+    text-align: center;
+    position: absolute;
+    list-style-type: none;
+    text decoration: none;
+    display: flex;
+    overflow: hidden;
+    width: 100%;
+    background: linear-gradient(to right, skyblue, white );
+}
+.dropdown li{
+    list-style-type: none;
+    background-color: rgb(61, 154, 185);
+    padding: 10px 15px;
+    margin: 0px; 
+    width: 100%;
+}
+.dropdown a{
+    display: block;
+    colour: skyblue;
+    text-decoration: none;
+    padding: 10px 15px;
+}
+.dropdown .content{
+    background-color: rgb(28, 81, 99);
+    position: absolute;
+    min-width: 100%;
+
+}
+.dropdown a:hover{
+    background-color:  palegreen;
+}
+body{
+    height: 100%
+}
+header{
+    background: teal;
+    padding: 20px;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.logo{
+    font-size: 30px;
+    font-weight: bold;
+    color:beige
+}
+ li{
+     display: inline-block;
+ }
+ 
